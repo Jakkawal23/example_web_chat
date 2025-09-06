@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แชทกับ AI</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-white">
+  <div class="flex h-screen">
+    <!-- Left Side - Chat List -->
+    <div class="w-1/4 bg-gray-800 border-r border-gray-700 p-4">
+      <button
+        onclick="newChat()"
+        class="w-full bg-blue-500 text-white px-4 py-2 rounded mb-4 hover:bg-blue-600"
+      >
+        New Chat
+      </button>
+      <h2 class="text-lg font-semibold mb-4">Today</h2>
+      <ul>
+        <li class="mb-2">
+          <a href="#chat1" class="block p-2 hover:bg-gray-700 rounded" onclick="loadChat('chat1')">
+            assembly/blu JavaScript's Team
+          </a>
+        </li>
+        <li class="mb-2">
+          <a href="#chat2" class="block p-2 hover:bg-gray-700 rounded" onclick="loadChat('chat2')">
+            angular @dynulencenter.tm'bq
+          </a>
+        </li>
+      </ul>
+      <h2 class="text-lg font-semibold mt-6 mb-4">Tabs</h2>
+      <ul>
+        <li class="mb-2">
+          <a href="#education" class="block p-2 hover:bg-gray-700 rounded" onclick="loadTab('education')">
+            ประวัติการศึกษา
+          </a>
+        </li>
+        <li class="mb-2">
+          <a href="#experience" class="block p-2 hover:bg-gray-700 rounded" onclick="loadTab('experience')">
+            ประสบการณ์การทำงาน
+          </a>
+        </li>
+        <li class="mb-2">
+          <a href="#skills" class="block p-2 hover:bg-gray-700 rounded" onclick="loadTab('skills')">
+            ทักษะ
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Right Side - Content -->
+    <div class="flex-1 flex flex-col items-center justify-center">
+      <div id="chatWindow" class="w-3/4 h-3/4 bg-gray-800 rounded-lg p-6 overflow-y-auto flex flex-col">
+        <div id="chatContent" class="flex-1">
+          <!-- ข้อความแชทหรือเนื้อหาของ Tab จะถูกโหลดที่นี่ -->
+          <div class="chat-message ai mb-4">
+            <div class="bg-gray-700 p-4 rounded-lg">
+              Hi, I'm DeepSeek. How can I help you today?
+            </div>
+          </div>
+        </div>
+        <div class="mt-4">
+          <div class="flex">
+            <input
+              id="chatInput"
+              type="text"
+              class="flex-1 p-2 bg-gray-700 text-white rounded-l focus:outline-none"
+              placeholder="Message DeepSeek"
+            />
+            <button
+              onclick="sendMessage()"
+              class="bg-blue-500 text-white px-4 py-2 rounded-r hover:bg-blue-600"
+            >
+              Send
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

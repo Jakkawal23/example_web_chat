@@ -1,0 +1,22 @@
+/* เพิ่มสไตล์เพิ่มเติมได้ที่นี่ */
+body {
+  font-family: Arial, sans-serif;
+}
+
+#chatWindow {
+  transition: opacity 0.3s ease;
+}
+
+/* สไตล์สำหรับข้อความแชท */
+.chat-message {
+  margin-bottom: 10px;
+  max-width: 70%;
+}
+
+.chat-message.user {
+  align-self: flex-end;
+}
+
+.chat-message.ai {
+  align-self: flex-start;
+}
